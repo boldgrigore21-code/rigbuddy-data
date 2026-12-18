@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-18T00:30:25Z",
+ "updated": "2026-12-18T18:53:27Z",
  "prices": {
   "wti": {
    "v": 77.73,
@@ -40,5 +40,26 @@
   "prices": "U.S. Energy Information Administration (EIA), daily spot prices",
   "rigs": "Baker Hughes Rig Count"
  },
- "errors": []
+ "errors": [
+  "rigs.us: https://rigcount.bakerhughes.com/ answered 403",
+  "rigs.regions: https://rigcount.bakerhughes.com/na-rig-count answered 403"
+ ],
+ "debug": [
+  {
+   "url": "https://rigcount.bakerhughes.com/",
+   "status": 403,
+   "type": "text/html",
+   "bytes": 378,
+   "text": " Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;rigcount&#46;bakerhughes&#46;com&#47;\" on this server. Reference&#32;&#35;18&#46;10291eb8&#46;1797620009&#46;1605b0ec https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;10291eb8&#46;1797620009&#46;1605b0ec ",
+   "links": []
+  },
+  {
+   "url": "https://rigcount.bakerhughes.com/na-rig-count",
+   "status": 403,
+   "type": "text/html",
+   "bytes": 398,
+   "text": " Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;rigcount&#46;bakerhughes&#46;com&#47;na&#45;rig&#45;count\" on this server. Reference&#32;&#35;18&#46;10291eb8&#46;1797620010&#46;1605b137 https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;10291eb8&#46;1797620010&#46;1605b137 ",
+   "links": []
+  }
+ ]
 }
