@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-20T18:21:13Z",
+ "updated": "2026-12-21T00:22:53Z",
  "prices": {
   "wti": {
    "v": 77.73,
@@ -23,17 +23,17 @@
  },
  "rigs": {
   "us": {
-   "v": 608,
-   "ch": 1
+   "v": 612,
+   "ch": 4
   },
-  "week": "2026-12-11",
+  "week": "2026-12-18",
   "permian": {
    "v": 278,
    "ch": 0
   },
   "nm": {
    "v": 102,
-   "ch": -1
+   "ch": 0
   }
  },
  "sources": {
@@ -43,26 +43,6 @@
  "errors": [
   "prices.wti: 403 Client Error: Forbidden for url: https://api.eia.gov/v2/petroleum/pri/spt/data/?api_key=18zbaMxQSBk2CpIpvm4FANfYNiqNbglnbRGzBKvD&frequency=daily&data%5B0%5D=value&facets%5Bseries%5D%5B%5D=RWTC&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=10",
   "prices.brent: 403 Client Error: Forbidden for url: https://api.eia.gov/v2/petroleum/pri/spt/data/?api_key=18zbaMxQSBk2CpIpvm4FANfYNiqNbglnbRGzBKvD&frequency=daily&data%5B0%5D=value&facets%5Bseries%5D%5B%5D=RBRTE&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=10",
-  "prices.gas: 403 Client Error: Forbidden for url: https://api.eia.gov/v2/natural-gas/pri/fut/data/?api_key=18zbaMxQSBk2CpIpvm4FANfYNiqNbglnbRGzBKvD&frequency=daily&data%5B0%5D=value&facets%5Bseries%5D%5B%5D=RNGWHHD&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=10",
-  "rigs.us: https://rigcount.bakerhughes.com/ answered 403",
-  "rigs.regions: https://rigcount.bakerhughes.com/na-rig-count answered 403"
- ],
- "debug": [
-  {
-   "url": "https://rigcount.bakerhughes.com/",
-   "status": 403,
-   "type": "text/html",
-   "bytes": 378,
-   "text": " Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;rigcount&#46;bakerhughes&#46;com&#47;\" on this server. Reference&#32;&#35;18&#46;8a1c1602&#46;1797790875&#46;63710f8f https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;8a1c1602&#46;1797790875&#46;63710f8f ",
-   "links": []
-  },
-  {
-   "url": "https://rigcount.bakerhughes.com/na-rig-count",
-   "status": 403,
-   "type": "text/html",
-   "bytes": 398,
-   "text": " Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;rigcount&#46;bakerhughes&#46;com&#47;na&#45;rig&#45;count\" on this server. Reference&#32;&#35;18&#46;8a1c1602&#46;1797790875&#46;63710fc0 https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;8a1c1602&#46;1797790875&#46;63710fc0 ",
-   "links": []
-  }
+  "prices.gas: 403 Client Error: Forbidden for url: https://api.eia.gov/v2/natural-gas/pri/fut/data/?api_key=18zbaMxQSBk2CpIpvm4FANfYNiqNbglnbRGzBKvD&frequency=daily&data%5B0%5D=value&facets%5Bseries%5D%5B%5D=RNGWHHD&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=10"
  ]
 }
