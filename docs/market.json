@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-30T01:51:28Z",
+ "updated": "2026-12-30T20:46:12Z",
  "prices": {
   "wti": {
    "v": 77.73,
@@ -52,16 +52,16 @@
    "url": "https://rigcount.bakerhughes.com/",
    "status": 403,
    "type": "text/html",
-   "bytes": 378,
-   "text": " Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;rigcount&#46;bakerhughes&#46;com&#47;\" on this server. Reference&#32;&#35;18&#46;8815d617&#46;1798595490&#46;ae8b7da0 https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;8815d617&#46;1798595490&#46;ae8b7da0 ",
+   "bytes": 376,
+   "text": " Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;rigcount&#46;bakerhughes&#46;com&#47;\" on this server. Reference&#32;&#35;18&#46;b13d517&#46;1798663575&#46;545e4e36 https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;b13d517&#46;1798663575&#46;545e4e36 ",
    "links": []
   },
   {
    "url": "https://rigcount.bakerhughes.com/na-rig-count",
    "status": 403,
    "type": "text/html",
-   "bytes": 398,
-   "text": " Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;rigcount&#46;bakerhughes&#46;com&#47;na&#45;rig&#45;count\" on this server. Reference&#32;&#35;18&#46;8815d617&#46;1798595490&#46;ae8b7e0f https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;8815d617&#46;1798595490&#46;ae8b7e0f ",
+   "bytes": 396,
+   "text": " Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;rigcount&#46;bakerhughes&#46;com&#47;na&#45;rig&#45;count\" on this server. Reference&#32;&#35;18&#46;b13d517&#46;1798663575&#46;545e4ee3 https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;b13d517&#46;1798663575&#46;545e4ee3 ",
    "links": []
   }
  ]
