@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T21:12:07Z",
+ "updated": "2026-12-30T01:51:28Z",
  "prices": {
   "wti": {
    "v": 77.73,
@@ -53,7 +53,7 @@
    "status": 403,
    "type": "text/html",
    "bytes": 378,
-   "text": " Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;rigcount&#46;bakerhughes&#46;com&#47;\" on this server. Reference&#32;&#35;18&#46;1913d517&#46;1798578729&#46;264048c1 https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;1913d517&#46;1798578729&#46;264048c1 ",
+   "text": " Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;rigcount&#46;bakerhughes&#46;com&#47;\" on this server. Reference&#32;&#35;18&#46;8815d617&#46;1798595490&#46;ae8b7da0 https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;8815d617&#46;1798595490&#46;ae8b7da0 ",
    "links": []
   },
   {
@@ -61,7 +61,7 @@
    "status": 403,
    "type": "text/html",
    "bytes": 398,
-   "text": " Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;rigcount&#46;bakerhughes&#46;com&#47;na&#45;rig&#45;count\" on this server. Reference&#32;&#35;18&#46;1913d517&#46;1798578729&#46;26404925 https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;1913d517&#46;1798578729&#46;26404925 ",
+   "text": " Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;rigcount&#46;bakerhughes&#46;com&#47;na&#45;rig&#45;count\" on this server. Reference&#32;&#35;18&#46;8815d617&#46;1798595490&#46;ae8b7e0f https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;8815d617&#46;1798595490&#46;ae8b7e0f ",
    "links": []
   }
  ]
